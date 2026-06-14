@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MyWeb</title>
+    <style>
+        body{
+            margin: 0;
+            background-image: url(foto/school.png);
+        }
+        .navbar ul{
+            list-style-type: none; 
+            background-color: #664930;
+            margin: 0px;
+            padding-bottom: 5px;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            gap: 50px;
+            justify-content: flex-end ;
+        }
+        .navbar ul li a{
+            text-decoration: none;
+            color: seashell;
+            font-family: Impact;
+            font-size: 20px;
+        }
+        /* Navigation Bar */
+        .navbar a:hover{
+            background-color: peru;
+            padding: 10px;}
+        header{
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            /* Efek Blur (Glassmorphism) */
+            background: rgba(102, 73, 48, 0.8); /* Warna cokelat transparan */
+            backdrop-filter: blur(10px); 
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+        }
+        .webname {
+            background-color: #664930;
+            margin: 0px;
+            padding-left: 10px;
+            padding-top: 5px;
+            color: azure;
+            font-family: Georgia;
+            font-size: 40px;}
+        .welcome{
+            font-size: 100px;
+            text-align: center;
+            font-family: cursive;
+            padding: 60px;
+            font-style: italic;
+            font-weight: 800;
+            background-image: url(foto/dogwpp2.jpg);
+            color: black;
+            text-shadow: 5px 5px white;}
+        .about{
+            display: flex;
+            background-color: #997E67}
+        .about figure{
+            text-align: center;}
+        .about h2{
+            font-size: 50px;
+            margin-top: 10px;
+            font-family: impact;
+            color: white;
+            margin-bottom: 1px;}
+        .about p{
+            font-size: 30px;
+            font-family: Arial;
+            text-align: justify;
+            margin-right: 20px;}
+        .products{
+            text-align: center;
+            padding-top: 40px;}
+        .goods {
+            display: inline-block;
+            margin: 20px;}
+        .goods .desc{
+            text-align: center;
+            padding: 10px;
+            font-family: Impact;
+            font-size: 25px;}
+        .goods img:hover{
+            transform: scale(1.2);}
+        .location h2{
+            text-align: center;
+            font-size: 50px;
+            font-family: Impact;}
+        .location .address{
+            font-size: 40px;}
+        .address {
+            margin: auto;
+            width: 50%;
+            background-color: #997E67;}
+        .address th{
+            padding: 10px;
+            color: white;}
+        .address td{
+            padding: 10px;
+            background-color: wheat;}
+        .register{
+            background-color: #FFDBBB;
+            display: flex;
+            justify-content: space-between;
+            margin: 0px}
+        .register h2{
+            font-size: 50px;
+            font-family: Impact;
+            text-align: center;
+            padding-top: 20px;}
+        .register .registertable {
+            font-size: 20px;
+            margin-left: auto;
+            margin-right: 30px;
+            margin-bottom: 10px;
+            font-family: sans-serif;}
+        footer{
+            background-color: #664930;
+            color: aliceblue;
+            padding-left: 20px;
+            font-size: 20px;
+            display: flex;
+            gap: 80px;}
+    
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="webname">COFFEE & PAWS</h1>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#welcome">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#location">Locations</a></li>
+                <li><a href="#register">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- WELCOME -->
+        <section class="welcome">
+            <p id="welcome">WELCOME TO OUR CAFE!</p>
+        </section>
+
+        <!-- ABOUT US -->
+        <section class="about">
+            <figure>
+                <img src="foto/doggys.webp" alt="error" width="400px">
+            </figure>
+            <article>
+                <h2 id="about">ABOUT US</h2>
+                <hr style="margin-right: 20px;">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Pariatur, delectus doloremque. Quae molestiae qui sed velit explicabo ullam esse, adipisci facere illum consequuntur corporis, et tempore ipsa atque laboriosam reiciendis!Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero fuga adipisci error laborum asperiores odit aperiam, quam eaque optio ratione corrupti quod delectus possimus modi quia voluptates, repudiandae facilis. Numquam!</p>
+            </article>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="products">
+            <h2 style="font-size: 50px; text-align: center; font-family: fantasy;" id="products">PRODUCTS</h2>
+            <section class="goods">
+                <section>
+                    <a href="" target="_blank"><img src="foto/coffee.png" alt="error" width="350"></a>
+                    <section class="desc">Coffee</section>
+                </section>
+            </section>
+
+            <section class="goods">
+                <section class="coffee">
+                    <a href="" target="_blank"><img src="foto/croissant.png" alt="error" height="350"></a>
+                    <section class="desc">Bakery</section>
+                </section>
+            </section>
+
+            <section class="goods">
+                <section>
+                    <a href="" target="_blank"><img src="foto/plushie.png" alt="error" width="350"></a>
+                    <section class="desc">Plushies</section>
+                </section>
+            </section>
+
+            <section class="goods">
+                <section>
+                    <a href="" target="_blank"><img src="foto/dogfood.png" alt="error" width="350"></a>
+                    <section class="desc">Dog Food</section>
+                </section>
+            </section>
+        </section>
+
+        <!-- LOCATIONS -->
+         <section class="location">
+            <h2 id="location">OUR LOCATIONS</h2>
+            <table class="address">
+                <thead>
+                    <tr>
+                        <th>City</th>
+                        <th>Address</th>
+                        <th>Contact</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Surabaya</td>
+                        <td>Jl. Supratman No. 21</td>
+                        <td>0821-4456-6789</td>
+                    </tr>
+                    <tr>
+                        <td>Jakarta</td>
+                        <td>Jl. Cempaka Barat No. 3</td>
+                        <td>0812-5678-3322</td>
+                    </tr>
+                    <tr>
+                        <td>Bali</td>
+                        <td>Jl. Ngurah Rai 36 </td>
+                        <td>0821-5689-2212</td>
+                    </tr>
+                    <tr>
+                        <td>Malang</td>
+                        <td>Jl. Bahagia Timur No.90</td>
+                        <td>0821-2432-6687</td>
+                    </tr>
+                </tbody>
+            </table>
+         </section>
+        
+         <br><br><br><br>
+        <!-- REGISTER -->
+         <section class="register">
+            <img src="foto/peekdog.png" alt="error" class="peekdog">
+                <form>
+                    <table border="0" cellspacing="0" cellpadding="5" class="registertable">
+                        <tr>
+                            <td colspan="2">
+                                <h2 id="register">BECOME A MEMBER!</h2>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td><label for="username">Email</label></td>
+                            <td><input type="text" name="" id="username" style="font-size: 30px;"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="password">Password</label></td>
+                            <td><input type="password" name="" id="password" style="font-size: 30px;"></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="gender">Gender</label>
+                            </td>
+                            <td>
+                                <input type="radio" name="kelamin" id="pria" style="font-size: 30px;">Male
+                                <input type="radio" name="kelamin" id="wanita">Female
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="asal">City</label></td>
+                            <td>
+                                <select name="" id="asal" style="font-size: 30px;">
+                                    <option value="">Jakarta</option>
+                                    <option value="">Bali</option>
+                                    <option value="">Surabaya</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td><button type="submit" style="font-size: 30px;">Register</button></td>
+                        </tr>
+                    </table>
+                </form>
+         </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>Author : ZidaneAri</p>
+        <p>goenkzidane@gmail.com</p>
+        <p>&copy; copyright reserved</p> <br> 
+    </footer>
+</body>
+</html>
